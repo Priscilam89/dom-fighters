@@ -1,0 +1,115 @@
+/* Configuração da Página */
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #e67e22;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 0px #000;
+    margin-bottom: 30px;
+}
+
+/* Container do Jogo */
+#game-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    padding: 40px;
+    background-color: #2a2a2a;
+    border: 2px solid #444;
+    border-radius: 15px;
+    width: fit-content;
+}
+
+/* Área de cada lutador */
+.fighters-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    gap: 15px; /* Espaço uniforme entre os elementos */
+}
+
+/* Moldura e Preenchimento da Vida */
+.health-bar-container {
+    width: 160px;
+    height: 15px;
+    background-color: #444;
+    border: 2px solid #000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.health-bar-fill {
+    width: 100%;
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+#player-health { background-color: #2ecc71; }
+#enemy-health { background-color: #e74c3c; }
+
+/* O SEGREDO DO ALINHAMENTO: Sprite Box */
+.sprite-box {
+    width: 150px;
+    height: 150px; /* Altura fixa impede que as barras subam ou desçam */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#player-sprite, #enemy-sprite {
+    max-width: 130px;
+    max-height: 130px;
+    object-fit: contain;
+}
+
+/* Botões e Mensagens */
+#player-attack-btn {
+    padding: 10px 25px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: transform 0.1s;
+    margin-left: 240px;
+}
+
+#player-attack-btn:active {
+    transform: scale(0.95);
+}
+
+.spacer {
+    height: 40px; /* Mesma altura do botão para equilibrar o lado do inimigo */
+}
+
+#game-messages {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #e67e22;
+    height: 25px;
+}
+
+#reset-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

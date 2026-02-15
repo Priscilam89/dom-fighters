@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Fighters: A Vingança do Click</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1> DOM FIGHTERS </h1>
+
+    <div id="game-container">
+        
+        <div class="fighters-area">
+            <div class="health-bar-container">
+                <div id="player-health" class="health-bar-fill"></div>
+            </div>
+            
+            <div class="sprite-box">
+                <img id="player-sprite" src="sprites/player_idle.png" alt="Jogador">
+            </div>
+
+            <button id="player-attack-btn">Atacar!</button>
+        </div>
+
+        <div class="fighters-area">
+            <div class="health-bar-container">
+                <div id="enemy-health" class="health-bar-fill"></div>
+            </div>
+
+            <div class="sprite-box">
+                <img id="enemy-sprite" src="sprites/enemy_attack.png" alt="Inimigo">
+            </div>
+
+            <div class="spacer"></div>
+        </div>
+
+    </div>
+
+    <div id="game-messages"></div>
+    <button id="reset-btn" style="display: none;">Reiniciar Jogo</button>
+
+    <audio id="MusicaFundo" src="audio/sound.mp3.mp3" loop autoplay></audio>
+    <script src="script.js"></script>
+</body>
+</html>
